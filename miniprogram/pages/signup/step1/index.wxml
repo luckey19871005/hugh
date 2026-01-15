@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="section-title">选择场次与票种</view>
+  <view class="card" wx:for="{{sessions}}" wx:key="_id">
+    <view class="session-title">{{item.title}}</view>
+    <view class="meta">{{item.timeText}} · 剩余{{item.remaining}}</view>
+    <view class="ticket" wx:for="{{item.tickets}}" wx:key="id">
+      <view>
+        <view class="ticket-name">{{ticket.name}}</view>
+        <view class="meta">{{ticket.rule}}</view>
+      </view>
+      <view class="ticket-right">
+        <view class="price">￥{{ticket.price}}</view>
+        <t-stepper value="{{ticket.count}}" min="0" max="{{ticket.max}}" bind:change="onStepper" data-session="{{item._id}}" data-ticket="{{ticket.id}}"></t-stepper>
+      </view>
+    </view>
+  </view>
+</view>
+
+<view class="sticky-footer">
+  <view class="footer-row">
+    <view>
+      <view class="price">￥{{totalPrice}}</view>
+      <view class="meta">共{{totalCount}}份</view>
+    </view>
+    <t-button theme="primary" size="large" bind:tap="nextStep">下一步</t-button>
+  </view>
+</view>

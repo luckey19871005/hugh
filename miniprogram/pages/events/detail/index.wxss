@@ -1,0 +1,17 @@
+.cover {
+  width: 100%;
+  height: 320rpx;
+  border-radius: 16rpx;
+  margin-bottom: 16rpx;
+}
+
+.meta {
+  color: #6b7280;
+  margin-top: 8rpx;
+}
+
+.footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

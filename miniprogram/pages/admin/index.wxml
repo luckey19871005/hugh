@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="card">
+    <view class="section-title">管理入口</view>
+    <view class="meta">仅管理员可见</view>
+    <t-button theme="primary" size="large" bind:tap="login">管理员登录</t-button>
+  </view>
+  <view class="card" wx:if="{{isAdmin}}">
+    <t-button theme="default" block bind:tap="goEvents">活动管理</t-button>
+    <t-button theme="default" block bind:tap="goCheckin">核销签到</t-button>
+    <t-button theme="default" block bind:tap="goRefunds">退款管理</t-button>
+  </view>
+</view>

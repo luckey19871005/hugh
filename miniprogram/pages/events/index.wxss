@@ -1,0 +1,12 @@
+.filter-card {
+  margin-bottom: 24rpx;
+}
+
+.event-card {
+  margin-bottom: 24rpx;
+}
+
+.meta {
+  color: #6b7280;
+  margin-top: 8rpx;
+}

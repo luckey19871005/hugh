@@ -1,0 +1,13 @@
+.member {
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f3f4f6;
+}
+
+.member:last-child {
+  border-bottom: none;
+}
+
+.meta {
+  color: #6b7280;
+  margin-top: 8rpx;
+}

@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="section-title">确认订单</view>
+  <view class="card">
+    <view class="meta">活动：{{summary.eventTitle}}</view>
+    <view class="meta">场次：{{summary.sessionTitle}}</view>
+    <view class="meta">票种：{{summary.ticketText}}</view>
+    <view class="meta">参与人：{{summary.childName}}</view>
+    <view class="meta">手机号：{{summary.phone}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">费用明细</view>
+    <view class="meta">合计 <text class="price">￥{{summary.totalPrice}}</text></view>
+  </view>
+</view>
+
+<view class="sticky-footer">
+  <t-button theme="primary" size="large" block bind:tap="pay">微信支付</t-button>
+</view>

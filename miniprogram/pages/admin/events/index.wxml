@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="card">
+    <t-button theme="primary" size="large" block bind:tap="createEvent">新增活动</t-button>
+  </view>
+
+  <block wx:for="{{events}}" wx:key="_id">
+    <view class="card" bind:tap="editEvent" data-id="{{item._id}}">
+      <view class="section-title">{{item.title}}</view>
+      <view class="meta">状态：{{item.statusText}}</view>
+      <view class="meta">{{item.location}}</view>
+    </view>
+  </block>
+</view>

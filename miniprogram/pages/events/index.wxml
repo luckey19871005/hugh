@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="card filter-card">
+    <view class="section-title">筛选条件</view>
+    <view class="tag-group">
+      <t-tag size="small" variant="light">北京</t-tag>
+      <t-tag size="small" variant="light">本周末</t-tag>
+      <t-tag size="small" variant="light">4-6岁</t-tag>
+      <t-tag size="small" variant="light">户外</t-tag>
+    </view>
+  </view>
+
+  <view class="section-title">精选活动</view>
+  <block wx:for="{{events}}" wx:key="_id">
+    <t-card class="event-card" title="{{item.title}}" description="{{item.location}}" image="{{item.cover}}" bind:tap="goDetail" data-id="{{item._id}}">
+      <view slot="content">
+        <view class="meta">{{item.dateText}} · 适龄 {{item.ageRange}}</view>
+        <view class="meta">剩余名额 {{item.remaining}} · 起价 <text class="price">￥{{item.minPrice}}</text></view>
+      </view>
+    </t-card>
+  </block>
+</view>

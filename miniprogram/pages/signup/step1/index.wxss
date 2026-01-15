@@ -1,0 +1,24 @@
+.session-title {
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.ticket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-top: 1rpx solid #f3f4f6;
+}
+
+.ticket-right {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

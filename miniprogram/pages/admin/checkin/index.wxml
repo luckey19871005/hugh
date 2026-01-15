@@ -1,0 +1,11 @@
+<view class="container">
+  <view class="section-title">核销签到</view>
+  <view class="card">
+    <t-input label="核销码" placeholder="输入订单核销码" value="{{code}}" bind:change="onInput" />
+    <t-button theme="primary" size="large" block bind:tap="confirm">确认核销</t-button>
+  </view>
+  <view class="card" wx:if="{{result}}">
+    <view class="section-title">核销结果</view>
+    <view class="meta">{{result.message}}</view>
+  </view>
+</view>

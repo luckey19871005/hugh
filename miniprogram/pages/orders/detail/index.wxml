@@ -1,0 +1,26 @@
+<view class="container">
+  <view class="card">
+    <view class="section-title">{{order.eventTitle}}</view>
+    <view class="meta">{{order.sessionTitle}}</view>
+    <view class="meta">状态：{{order.statusText}}</view>
+    <view class="meta">订单号：{{order._id}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">电子凭证</view>
+    <image class="qr" src="{{order.qrCode}}" mode="aspectFit"></image>
+    <view class="meta">核销码：{{order.checkCode}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">报名信息</view>
+    <view class="meta">孩子：{{order.childName}}</view>
+    <view class="meta">手机号：{{order.phone}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">退款</view>
+    <view class="meta">{{order.refundRule}}</view>
+    <t-button theme="default" size="medium" bind:tap="applyRefund">发起退款</t-button>
+  </view>
+</view>

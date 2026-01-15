@@ -1,0 +1,18 @@
+<view class="container">
+  <view class="section-title">{{eventId ? '编辑活动' : '新增活动'}}</view>
+  <view class="card">
+    <t-input label="活动标题" value="{{form.title}}" bind:change="onInput" data-field="title" />
+    <t-input label="地点" value="{{form.location}}" bind:change="onInput" data-field="location" />
+    <t-input label="适龄" value="{{form.ageRange}}" bind:change="onInput" data-field="ageRange" />
+    <t-input label="封面" value="{{form.cover}}" bind:change="onInput" data-field="cover" placeholder="上传后填入云存储地址" />
+    <t-textarea label="详情" value="{{form.description}}" bind:change="onInput" data-field="description" />
+  </view>
+  <view class="card">
+    <view class="section-title">上架状态</view>
+    <t-button theme="default" size="medium" bind:tap="toggleStatus">{{form.isPublished ? '下架' : '上架'}}</t-button>
+  </view>
+</view>
+
+<view class="sticky-footer">
+  <t-button theme="primary" size="large" block bind:tap="save">保存</t-button>
+</view>

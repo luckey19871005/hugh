@@ -1,0 +1,24 @@
+<view class="container">
+  <view class="section-title">填写参与人信息</view>
+  <view class="card">
+    <t-input label="家长手机号" placeholder="用于联系" value="{{form.phone}}" bind:change="onInput" data-field="phone" />
+    <t-input label="紧急联系人" placeholder="姓名+电话" value="{{form.emergency}}" bind:change="onInput" data-field="emergency" />
+    <t-input label="孩子姓名" placeholder="孩子姓名" value="{{form.childName}}" bind:change="onInput" data-field="childName" />
+    <t-input label="孩子年龄" placeholder="如 5" value="{{form.childAge}}" bind:change="onInput" data-field="childAge" />
+    <t-input label="身份证后4位" placeholder="选填" value="{{form.id4}}" bind:change="onInput" data-field="id4" />
+    <t-textarea label="健康情况" placeholder="过敏/注意事项" value="{{form.health}}" bind:change="onInput" data-field="health" />
+    <t-textarea label="备注" placeholder="其他说明" value="{{form.remark}}" bind:change="onInput" data-field="remark" />
+  </view>
+
+  <view class="card">
+    <view class="section-title">常用成员</view>
+    <view class="member" wx:for="{{members}}" wx:key="id" bind:tap="useMember" data-id="{{item.id}}">
+      <view>{{item.childName}} · {{item.childAge}}岁</view>
+      <view class="meta">{{item.phone}}</view>
+    </view>
+  </view>
+</view>
+
+<view class="sticky-footer">
+  <t-button theme="primary" size="large" block bind:tap="nextStep">确认并下一步</t-button>
+</view>

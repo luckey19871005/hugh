@@ -1,0 +1,7 @@
+{
+  "name": "wanqu-mini",
+  "version": "1.0.0",
+  "dependencies": {
+    "tdesign-miniprogram": "^1.5.1"
+  }
+}

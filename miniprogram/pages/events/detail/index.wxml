@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="card">
+    <image class="cover" src="{{event.cover}}" mode="aspectFill"></image>
+    <view class="section-title">{{event.title}}</view>
+    <view class="meta">{{event.dateText}} · {{event.location}}</view>
+    <view class="meta">剩余名额 {{event.remaining}} · 报名截止 {{event.deadlineText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">活动亮点</view>
+    <rich-text nodes="{{event.description}}"></rich-text>
+  </view>
+
+  <view class="card">
+    <view class="section-title">适龄与费用</view>
+    <view class="meta">适龄 {{event.ageRange}}</view>
+    <view class="meta">费用包含 {{event.includes}}</view>
+    <view class="meta">费用不含 {{event.excludes}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">退款规则与提示</view>
+    <view class="meta">{{event.refundRule}}</view>
+    <view class="meta">{{event.riskNotice}}</view>
+  </view>
+</view>
+
+<view class="sticky-footer">
+  <view class="footer-row">
+    <view>
+      <view class="price">￥{{event.minPrice}}</view>
+      <view class="meta">起价</view>
+    </view>
+    <t-button theme="primary" size="large" bind:tap="startSignup">立即报名</t-button>
+  </view>
+</view>

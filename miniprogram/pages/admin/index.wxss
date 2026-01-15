@@ -1,0 +1,8 @@
+.meta {
+  color: #6b7280;
+  margin-bottom: 16rpx;
+}
+
+.card t-button {
+  margin-top: 16rpx;
+}

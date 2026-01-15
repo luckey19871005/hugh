@@ -1,0 +1,7 @@
+.order-card {
+  margin: 24rpx 0;
+}
+
+.meta {
+  color: #6b7280;
+}
